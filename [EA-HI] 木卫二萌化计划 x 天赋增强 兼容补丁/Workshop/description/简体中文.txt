@@ -1,0 +1,24 @@
+[h3]本模组由 DeepSeek v4.1 Flash with DeepSeek Harness 制作[/h3]
+
+对于 [url=https://steamcommunity.com/workshop/filedetails/?id=3127901589][EA-HI] 木卫二萌化整合包 with male characters[/url]，请使用 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3826361610][EA-HI] 木卫二萌化整合包 with male characters x 天赋增强 兼容补丁[/url]
+
+[h1]简介[/h1]
+这是一个 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2809175631][EA-HI] 木卫二萌化计划[/url] v2.2.4 与 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2803561945]天赋增强 - Talent Enhancement[/url] v1.34 的兼容补丁，对于两个模组都修改的部分提供了兼容，包括：
+[list]
+    [*]爆鸣
+    [*]木卫二之交
+    [*]亡眼步枪
+    [*]手炮子弹
+    [*]冲锋枪弹匣
+    [*]贫化燃料冲锋枪弹夹
+[/list]
+
+[h1]排序[/h1]
+[olist]
+    [*][EA-HI] 木卫二萌化计划 x 天赋增强 兼容补丁
+    [*][EA-HI] 木卫二萌化计划
+    [*]天赋增强 - Talent Enhancement
+[/olist]
+
+[h1]后记[/h1]
+第一次用ai做mod，感觉很奇怪，就有种它按理来讲出问题的可能性比我低，但不知道它按不按理的感觉……不管了先就这样吧反正做出来了www

@@ -1,0 +1,23 @@
+[h3]This mod was made by DeepSeek v4.1 Flash with DeepSeek Harness[/h3]
+
+For [url=https://steamcommunity.com/workshop/filedetails/?id=3127901589][EA-HI] 木卫二萌化整合包 with male characters[/url], please use [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3826361610][EA-HI] 木卫二萌化整合包 with male characters x 天赋增强 兼容补丁[/url].
+
+[h1]Introduction[/h1]
+This is a compatibility patch for [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2809175631][EA-HI] 木卫二萌化计划[/url] v2.2.4 and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2803561945]天赋增强 - Talent Enhancement[/url] v1.34, providing compatibility for the parts modified by both mods, including:
+[list]
+    [*]Boom Stick
+    [*]Europan Handshake
+    [*]Deadeye Carbine
+    [*]Handcannon Round
+    [*]SMG Magazine
+    [*]Depleted Fuel SMG Magazine
+[/list]
+
+[h1]Load Order[/h1]
+[olist]
+    [*][EA-HI] 木卫二萌化计划 x 天赋增强 兼容补丁
+    [*][EA-HI] 木卫二萌化计划
+    [*]天赋增强 - Talent Enhancement
+[/olist]
+
+[b]Translated by DeepSeek Web[/b]
