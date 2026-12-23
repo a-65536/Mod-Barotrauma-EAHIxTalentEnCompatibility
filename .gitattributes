@@ -1,1 +1,2 @@
 *.xml linguist-detectable=true
+_tools/** linguist-detectable=false
